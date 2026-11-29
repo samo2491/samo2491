@@ -71,10 +71,10 @@ Forked projects I am exploring:
 ### Local AI Benchmark Lab
 
 <div align="center">
-  <img src="assets/generated/research.svg" width="100%" alt="Local AI benchmark dashboard">
+  <img src="https://raw.githubusercontent.com/samo2491/local-ai-research/main/assets/benchmark-dashboard.svg" width="100%" alt="Local AI benchmark dashboard">
 </div>
 
-[Research methodology, experiment plans and benchmark collector](research/README.md) — measurements are published only after a local run and review.
+[**local-ai-research**](https://github.com/samo2491/local-ai-research) — research methodology, experiment plans and benchmark collector — measurements are published only after a local run and review.
 
 ---
 
