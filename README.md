@@ -125,6 +125,25 @@ Beyond AI infrastructure, I am interested in Arduino, ESP32, Raspberry Pi, CNC m
   </picture>
 </p>
 
+### Project Activity
+
+[![Profile telemetry workflow](https://github.com/samo2491/samo2491/actions/workflows/profile-telemetry.yml/badge.svg)](https://github.com/samo2491/samo2491/actions/workflows/profile-telemetry.yml)
+
+<div align="center">
+  <img src="assets/generated/activity.svg" width="100%" alt="Public project activity dashboard">
+</div>
+
+### Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
+    <img src="assets/generated/snake-light.svg" width="100%" alt="Animated GitHub contribution calendar">
+  </picture>
+</p>
+
+<sub>Generated daily with GitHub Actions. Project metrics use public repository metadata only; the snake uses GitHub's contribution calendar.</sub>
+
 ---
 
 <p align="center">
