@@ -9,6 +9,8 @@ on:
     paths:
       - '.github/workflows/profile-telemetry.yml'
       - 'scripts/generate_activity.py'
+      - 'research/results/**'
+      - 'research/scripts/generate_dashboard.py'
 
 permissions:
   contents: write
@@ -30,6 +32,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PROFILE_OWNER: ${{ github.repository_owner }}
         run: python3 scripts/generate_activity.py
+
+      - name: Validate benchmark scripts and generate research dashboard
+        run: |
+          python3 -m py_compile research/scripts/*.py
+          python3 research/scripts/collect_llama_bench.py --help
+          python3 research/scripts/generate_dashboard.py --output assets/generated/research.svg
 
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
