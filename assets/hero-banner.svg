@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset="1" stop-color="#10232b"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#8bd448"/><stop offset=".52" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#27374a" stroke-width=".65" fill="none"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="1198" height="398" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="400" fill="url(#bg)"/><rect width="1200" height="400" fill="url(#grid)" opacity=".55"/>
+<rect width="1200" height="4" fill="url(#accent)"/><rect y="4" width="1200" height="44" fill="#111a27"/>
+<path d="M0 48H1200" stroke="#26384b"/>
+<circle cx="26" cy="26" r="6" fill="#ff625b"/><circle cx="48" cy="26" r="6" fill="#f5bd45"/><circle cx="70" cy="26" r="6" fill="#2bd17e"/>
+<g font-family="monospace">
+<text x="600" y="31" font-size="15" fill="#a0aec0" text-anchor="middle">samo2491 :: AI &amp; ENGINEERING LAB</text>
+<circle cx="1081" cy="26" r="5" fill="#8bd448"/><text x="1095" y="31" font-size="13" fill="#8bd448">BUILDING</text>
+<text x="43" y="147" font-size="21" fill="#22d3ee">Local AI / Robotics / Software / Hardware</text>
+</g>
+<text x="40" y="111" font-family="Arial, sans-serif" font-size="55" font-weight="800" fill="#f1f5f9">SAMO2491</text>
+<rect x="40" y="180" width="668" height="183" rx="10" stroke="#26384b" fill="#080d16"/>
+<g font-family="monospace" font-size="18">
+<text x="61" y="213" fill="#8bd448">$ whoami</text>
+<text x="61" y="242" fill="#cbd5e1">Developer &amp; engineering enthusiast</text>
+<text x="61" y="278" fill="#8bd448">$ research --current</text>
+<text x="61" y="307" fill="#cbd5e1">Local LLMs | MoE | Autonomous systems</text>
+<rect x="61" y="326" width="11" height="18" fill="#22d3ee"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g>
+<g transform="translate(730 180)"><rect width="209" height="88" rx="9" fill="#111c29" stroke="#26384b"/><text x="15" y="25" font-family="monospace" font-size="13" fill="#8bd448">AI COMPUTE</text><text x="15" y="59" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#f1f5f9">DGX Spark</text></g><g transform="translate(951 180)"><rect width="209" height="88" rx="9" fill="#111c29" stroke="#26384b"/><text x="15" y="25" font-family="monospace" font-size="13" fill="#22d3ee">DESKTOP GPU</text><text x="15" y="59" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#f1f5f9">RTX 4060</text></g><g transform="translate(730 275)"><rect width="209" height="88" rx="9" fill="#111c29" stroke="#26384b"/><text x="15" y="25" font-family="monospace" font-size="13" fill="#22d3ee">SECOND GPU</text><text x="15" y="59" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">GTX 1650 SUPER</text></g><g transform="translate(951 275)"><rect width="209" height="88" rx="9" fill="#111c29" stroke="#26384b"/><text x="15" y="25" font-family="monospace" font-size="13" fill="#a78bfa">HOST RAM</text><text x="15" y="59" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#f1f5f9">32 GB</text></g>
+</g><rect x="1" y="1" width="1198" height="398" rx="15" fill="none" stroke="#26384b"/>
+</svg>
